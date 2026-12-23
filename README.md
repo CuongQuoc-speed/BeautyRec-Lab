@@ -29,3 +29,6 @@ Gói có **174 ảnh thu nhỏ** dùng cho các hồ sơ mẫu và các sản ph
 | Ảnh và thông tin sản phẩm | [Amazon Reviews 2023, McAuley Lab](https://amazon-reviews-2023.github.io/) · [Meta All Beauty](https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/meta_categories/meta_All_Beauty.jsonl.gz) |
 | Ảnh bìa trang Khám phá | [Alesia Kozik / Pexels](https://www.pexels.com/photo/photo-of-a-brown-bottle-7797741/) |
 | Phông chữ | Inter và Playfair Display, SIL Open Font License trong `static/fonts` |
+## link WEB
+
+https://beautyrec-lab.streamlit.app/
